@@ -298,14 +298,14 @@ files = [
 
 [[package]]
 name = "autopep8"
-version = "2.3.2"
+version = "2.4.0"
 description = "A tool that automatically formats Python code to conform to the PEP 8 style guide"
 optional = false
-python-versions = ">=3.9"
+python-versions = ">=3.11"
 groups = ["main", "dev"]
 files = [
-    {file = "autopep8-2.3.2-py2.py3-none-any.whl", hash = "sha256:ce8ad498672c845a0c3de2629c15b635ec2b05ef8177a6e7c91c74f3e9b51128"},
-    {file = "autopep8-2.3.2.tar.gz", hash = "sha256:89440a4f969197b69a995e4ce0661b031f455a9f776d2c5ba3dbd83466931758"},
+    {file = "autopep8-2.4.0-py2.py3-none-any.whl", hash = "sha256:20c0468256613ef38cee0e6555bc562380bff1251eb215d02d63c82ed7516daa"},
+    {file = "autopep8-2.4.0.tar.gz", hash = "sha256:d0ee920c349939c0e8b4df38ac78dd61443d918cf6156d4da0815f9e0e702210"},
 ]
 
 [package.dependencies]
@@ -3481,4 +3481,4 @@ propcache = ">=0.2.1"
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.12,<3.15"
-content-hash = "1b462d246b20e68cf2d5cb8acd8f3bb9cb95c3156e4096ba1948cac4282c6936"
+content-hash = "ed861071af2ecfc27a01db3da6b4a07beca3e85ed4cc94c8e2c91ec1469a9732"
